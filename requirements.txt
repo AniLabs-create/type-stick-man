@@ -1,0 +1,6 @@
+# pygame-ce is a drop-in, actively-maintained fork of pygame (same `import pygame`
+# in code) with prebuilt wheels for newer Python versions sooner than the
+# original pygame project. If you already have plain "pygame" installed and
+# working, that's fine too -- just don't install both.
+pygame-ce>=2.5.0
+numpy>=1.24.0
